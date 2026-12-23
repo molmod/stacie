@@ -139,7 +139,7 @@ def test_variance():
 def test_ndofs_nyquist_parity(nstep: int):
     """Check ``ndofs`` and Plancherel's theorem for all ``nstep % 4`` residues.
 
-    By the real DFT symmetry ``|X_{N-k}| = |X_k|``, the Nyquist bin at ``k = N/2``
+    By the real DFT symmetry ``X_{N-k} = conj(X_k)``, the Nyquist bin at ``k = N/2``
     is purely real and exists if and only if ``nstep`` is even,
     so ``ndofs[-1]`` equals ``nindep`` for even ``nstep`` and ``2 * nindep`` for odd ``nstep``.
     """
