@@ -9,6 +9,13 @@ and this project adheres to [Effort-based Versioning](https://jacobtomlinson.dev
 
 (no summary yet)
 
+### Fixed
+
+- The number of degrees of freedom of the last spectrum grid point in `compute_spectrum`
+  was wrong for input sequences of length $4 n$ or $4 n + 3$ (for integer $n$).
+  The impact on the output of `estimate_acint` is negligible,
+  because the highest-frequency grid point has practically no weight in the fit.
+
 (v1.3.0)=
 ## [1.3.0] - 2026-10-12
 
